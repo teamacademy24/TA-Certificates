@@ -12,7 +12,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase.pdfmetrics import stringWidth
 
-BASE_URL = "https://profswatraj-stack.github.io/teamacademy-certificates/"
+BASE_URL = "https://teamacademy24.github.io/TA-Certificates/"
 DATE_FORMAT = "%d %B %Y"  # Example: 23 November 2026
 
 # ---------- CERTIFICATE LAYOUT ----------
