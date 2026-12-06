@@ -32,10 +32,10 @@
       "name": "Certified Planning Engineer with Primavera P6",
       "badge": "badges/P6.png"
     },
-    "MSO": {
-      "name": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
-      "badge": null,
-      "legacy": true
-    }
+   "MSO": {
+  "name": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
+  "badge": "badges/MSO.png",
+  "legacy": true
+}
   }
 }
