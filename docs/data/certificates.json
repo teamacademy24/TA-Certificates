@@ -4,7 +4,7 @@
     "student": "Test Student",
     "course": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
     "issued": "2026-11-23",
-    "sha256": "062c6446fcb4ea3d98be3b218b2c1e9463efd9095c085440046ed9debf354c72",
+    "sha256": "9c615a346fe025c492adb1daedc048f202d28c9f9d07e9fddf24ffddef768ac1",
     "course_code": "MSO"
   },
   {
@@ -13,7 +13,7 @@
     "course": "Certified AI Business Practitioner",
     "course_code": "AIBP",
     "issued": "2026-12-07",
-    "sha256": "f88723b5ce7fb0c7a175539bc2df2e1175febca213451ed87eddd73f682144d5"
+    "sha256": "d9fc9c00c5cad16ff7abea17aa61ed7b2289eacb3f5bd024e11c7b6acabae224"
   },
   {
     "id": "TA-2026-MAEXCEL-0001",
@@ -21,7 +21,7 @@
     "course": "Microsoft Advanced Excel",
     "course_code": "MAEXCEL",
     "issued": "2026-12-07",
-    "sha256": "823c391fffaadcc739c6350d1760b7e65986523804addf8c10b934fda8260c2b"
+    "sha256": "9f53260be2393269865e5d5eb5cf9aaf4ef1694188c943ded26f74184759fb17"
   },
   {
     "id": "TA-2026-CHQ-0001",
@@ -29,7 +29,7 @@
     "course": "Certified Professional in Healthcare Quality",
     "course_code": "CHQ",
     "issued": "2026-12-07",
-    "sha256": "8087156d6f24954d704eed7ad917da21529034ff951559d8782247d881898689"
+    "sha256": "8447d2b8d9837d3e7a448361067bac01d194a5d3613c7e241e776aefd890c2a1"
   },
   {
     "id": "TA-2026-JAVA-0001",
@@ -37,7 +37,7 @@
     "course": "Certified JAVA Programmer",
     "course_code": "JAVA",
     "issued": "2026-12-07",
-    "sha256": "2aeb30ddd06f640fca809f9a0f7c7252e09914154d3916db15b7a1ffbfa9a1d7"
+    "sha256": "4074401557c8886dc15235a93730076bca3e8f842d83980f13de440be46d00f9"
   },
   {
     "id": "TA-2026-PMP-0001",
@@ -45,7 +45,7 @@
     "course": "PMI Authorised PMP Exam Prep Course",
     "course_code": "PMP",
     "issued": "2026-12-07",
-    "sha256": "eb7443ebae562f15a8d638bb0d2fc2a3c6bb919cabc1190ce96386356a21d84e"
+    "sha256": "f44ea48793926acbfa29b5773e06e839126c642df7621cfa4cd0c58c7f29f907"
   },
   {
     "id": "TA-2026-POWERBI-0001",
@@ -53,7 +53,7 @@
     "course": "Microsoft Power BI Data & Business Analyst",
     "course_code": "POWERBI",
     "issued": "2026-12-07",
-    "sha256": "5551eccb1bf5d54a1f9fd11d02bd52eefcdda7763bc0ccbb9fe7e148f5274d82"
+    "sha256": "c2e678cc8185757a8b9b723003b85f8b4299b396823e04b74c122719d817150f"
   },
   {
     "id": "TA-2026-PYTHON-0001",
@@ -61,7 +61,7 @@
     "course": "Certified Python Specialist",
     "course_code": "PYTHON",
     "issued": "2026-12-07",
-    "sha256": "8c57d5ac25555bb2d271ef780e300002032b5f3f687b8ba2beb9336235569562"
+    "sha256": "9f7c02c8b571bf21be91cd3c4e4462acbb11ff0753ca914822f9e5259d2907e8"
   },
   {
     "id": "TA-2026-P6-0001",
@@ -69,6 +69,14 @@
     "course": "Certified Planning Engineer with Primavera P6",
     "course_code": "P6",
     "issued": "2026-12-07",
-    "sha256": "bef16561126738320beb242238d34e7b76b7e0c1cd6e7cf8450e2fa92a55c2e0"
+    "sha256": "95697210118718f72cf81a3246948e4d192a455c0bfd709acdef3a57f75273e0"
+  },
+  {
+    "id": "TA-2026-AIBP-0002",
+    "student": "Swathi J",
+    "course": "Certified AI Business Practitioner",
+    "course_code": "AIBP",
+    "issued": "2026-12-07",
+    "sha256": "b00851d6af5376da0f3fc16b642251f02204095c41f468f9ddbc17a1fed9aa0e"
   }
 ]
