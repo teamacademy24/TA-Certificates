@@ -4,7 +4,71 @@
     "student": "Test Student",
     "course": "Certified Professional in Microsoft Office: Word, Excel, PowerPoint",
     "issued": "2026-11-23",
-    "sha256": "ed5e7319065cf66d19d3ffa471391ce400421bb749c5ab71d6f663337154630f",
+    "sha256": "971a82e64d1f1f55632b95cfd87e5739a0fd8490bff282ce85168a3ca9f2f98f",
     "course_code": "MSO"
+  },
+  {
+    "id": "TA-2026-AIBP-0001",
+    "student": "Test AIBP Student",
+    "course": "Certified AI Business Practitioner",
+    "course_code": "AIBP",
+    "issued": "2026-12-07",
+    "sha256": "9d4086fdd7e26b9b1bd01de2946b407eb52a145017bb846ff209baef74de013a"
+  },
+  {
+    "id": "TA-2026-MAEXCEL-0001",
+    "student": "Test Advanced Excel Student",
+    "course": "Microsoft Advanced Excel",
+    "course_code": "MAEXCEL",
+    "issued": "2026-12-07",
+    "sha256": "58e05dfe0fb68063965ccdcd25a482a9849f6ae1f4a89c8bdd71cbfcbe271248"
+  },
+  {
+    "id": "TA-2026-CHQ-0001",
+    "student": "Test CHQ Student",
+    "course": "Certified Professional in Healthcare Quality",
+    "course_code": "CHQ",
+    "issued": "2026-12-07",
+    "sha256": "dc2d3400ed3207c05408674f807480a28e1d238a45573dcab9e27f3d50709eb9"
+  },
+  {
+    "id": "TA-2026-JAVA-0001",
+    "student": "Test Java Student",
+    "course": "Certified JAVA Programmer",
+    "course_code": "JAVA",
+    "issued": "2026-12-07",
+    "sha256": "b1815c30cc7ec61aec1d7370f5d19a6cd90ea28139c28728337a225bcd82b5ca"
+  },
+  {
+    "id": "TA-2026-PMP-0001",
+    "student": "Test PMP Student",
+    "course": "PMI Authorised PMP Exam Prep Course",
+    "course_code": "PMP",
+    "issued": "2026-12-07",
+    "sha256": "1cec6ccb40a897049f590b75b25f457feb9fca1e47a022675e6b5fa3fea048f7"
+  },
+  {
+    "id": "TA-2026-POWERBI-0001",
+    "student": "Test Power BI Student",
+    "course": "Microsoft Power BI Data & Business Analyst",
+    "course_code": "POWERBI",
+    "issued": "2026-12-07",
+    "sha256": "ca0d9f1f071d423c4e34cd53aab6aba15e07e706ef19a0a1ef8cc95e58d520c9"
+  },
+  {
+    "id": "TA-2026-PYTHON-0001",
+    "student": "Test Python Student",
+    "course": "Certified Python Specialist",
+    "course_code": "PYTHON",
+    "issued": "2026-12-07",
+    "sha256": "f67d26b7bae3ced2ffff162247fee585468f293f1924f7eb2376d3a6c3c4d8d6"
+  },
+  {
+    "id": "TA-2026-P6-0001",
+    "student": "Test P6 Student",
+    "course": "Certified Planning Engineer with Primavera P6",
+    "course_code": "P6",
+    "issued": "2026-12-07",
+    "sha256": "4e73ae494166557500c85d34c5a148e4788c0b8e1e4955877216528a8b802427"
   }
 ]
